@@ -25,7 +25,7 @@
     </marker>
   </defs>
 
-  <text x="20" y="18" font-size="15" font-weight="700">Esquema Sakila — tienda de alquiler de películas (PostgreSQL)</text>
+  <text x="20" y="18" font-size="15" font-weight="700">Esquema Sakila: tienda de alquiler de películas (PostgreSQL)</text>
 
   <!-- Lane labels -->
   <text class="lane" x="20" y="45">GEOGRAFÍA</text>
