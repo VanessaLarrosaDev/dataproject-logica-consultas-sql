@@ -149,7 +149,7 @@ Criterio seguido para las 64 consultas de [consultas.sql](consultas.sql):
 Repositorio público en GitHub con `README.md`, `esquema_bbdd.svg` y
 `consultas.sql`.
 
-<!-- TODO: enlace al repositorio una vez publicado -->
+**Repositorio:** https://github.com/VanessaLarrosaDev/dataproject-logica-consultas-sql
 
 ## 5. Estructura del repositorio
 
