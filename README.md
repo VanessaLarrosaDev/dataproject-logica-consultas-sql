@@ -1,4 +1,4 @@
-# Proyecto Final SQL — Tienda de Películas
+# Proyecto Final SQL/Tienda de Películas
 
 Proyecto final del módulo de SQL del Máster en Data Analytics.
 Resolución de 64 consultas analíticas sobre **Sakila**, la base de datos
@@ -285,4 +285,4 @@ Repositorio público en GitHub con `README.md`, `esquema_bbdd_dbeaver.png`,
 
 ---
 
-**Autora:** Vanessa Larrosa Vilar — Fecha de entrega: 17/08/2026
+**Autora:** Vanessa Larrosa Vilar - Fecha de entrega: 17/08/2026
