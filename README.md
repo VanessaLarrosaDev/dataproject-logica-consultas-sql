@@ -49,12 +49,11 @@ enunciado *"DataProject: Lógica Consultas SQL"*. A lo largo del archivo
 
 ## 3. Esquema de la base de datos
 
-![Esquema de la base de datos](esquema_bbdd.svg)
+![Esquema de la base de datos](esquema_bbdd_dbeaver.png)
 
-*Diagrama entidad-relación generado a partir de las 15 tablas y sus claves
-primarias/foráneas reales (extraídas de `BBDD_Proyecto_shakila_sinuser.sql`).
-Líneas continuas = relación estructural principal; líneas discontinuas =
-clave foránea secundaria del mismo tipo de vínculo.*
+*Diagrama entidad-relación de las 15 tablas, exportado directamente desde la
+vista "Diagrama" de DBeaver sobre el esquema `public` de la conexión `sakila`
+(incluye también la vista `actor_num_peliculas` creada en la consulta 48).*
 
 La base de datos corresponde al esquema clásico **Sakila**: una tienda de
 alquiler de películas con 15 tablas, restauradas a partir del script
@@ -144,10 +143,24 @@ Criterio seguido para las 64 consultas de [consultas.sql](consultas.sql):
   "antepenúltimo alquiler" en la 11) se documentó en un comentario el
   criterio adoptado.
 
-### 4.4. Entrega
+### 4.4. Evidencia de ejecución en DBeaver
 
-Repositorio público en GitHub con `README.md`, `esquema_bbdd.svg` y
-`consultas.sql`.
+Capturas tomadas contra la conexión `sakila` (PostgreSQL 16, `localhost:5432`)
+ya restaurada, para dejar constancia de que el esquema y las consultas
+funcionan de verdad en DBeaver y no solo sobre el papel:
+
+**Las 15 tablas del esquema `public`, con su recuento de filas:**
+
+![Tablas del esquema en DBeaver](dbeaver_tablas.png)
+
+**Consulta 15 (ingresos totales) ejecutada con `Ctrl+Enter`, resultado 67.416,51 €, coincidiendo con el apartado 6.3:**
+
+![Consulta 15 ejecutada en DBeaver](dbeaver_consulta_ejemplo.png)
+
+### 4.5. Entrega
+
+Repositorio público en GitHub con `README.md`, `esquema_bbdd_dbeaver.png`,
+`dbeaver_tablas.png`, `dbeaver_consulta_ejemplo.png` y `consultas.sql`.
 
 **Repositorio:** https://github.com/VanessaLarrosaDev/dataproject-logica-consultas-sql
 
@@ -155,9 +168,11 @@ Repositorio público en GitHub con `README.md`, `esquema_bbdd.svg` y
 
 ```
 .
-├── README.md          # Este documento: pasos seguidos e informe de análisis
-├── esquema_bbdd.svg   # Diagrama del esquema de la base de datos
-└── consultas.sql      # Las 64 consultas resueltas, numeradas y comentadas
+├── README.md                      # Este documento: pasos seguidos e informe de análisis
+├── esquema_bbdd_dbeaver.png       # Diagrama del esquema, exportado desde DBeaver
+├── dbeaver_tablas.png             # Evidencia: las 15 tablas cargadas en DBeaver
+├── dbeaver_consulta_ejemplo.png   # Evidencia: una consulta ejecutada con resultado
+└── consultas.sql                  # Las 64 consultas resueltas, numeradas y comentadas
 ```
 
 ## 6. Informe de análisis de los datos
